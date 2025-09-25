@@ -1,0 +1,1 @@
+Gak tau buat apaan
